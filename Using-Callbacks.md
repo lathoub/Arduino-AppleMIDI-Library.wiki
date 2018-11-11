@@ -70,5 +70,5 @@ And that's it! Just put the name of the function, and the library will automatic
 If for some reason, you want to disconnect the callback later on in your sketch, you can do it like this:
 
 ```c++
-MIDI.disconnectCallbackFromType(midi::NoteOn);
+AppleMIDI.disconnectCallbackFromType(midi::NoteOn);
 ```
