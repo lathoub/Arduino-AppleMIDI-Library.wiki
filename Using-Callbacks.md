@@ -43,10 +43,9 @@ Once you have your function correctly set, you need to tell the library to use i
 
 ```c++
 #include <Ethernet.h>
-
-#include "AppleMidi.h"
-
-APPLEMIDI_CREATE_DEFAULT_INSTANCE(); // see definition in AppleMidi_Defs.h
+#include <AppleMIDI.h>
+...
+APPLEMIDI_CREATE_DEFAULTSESSION_INSTANCE();
 ...
 void doSomeStuffWithNoteOn(byte channel, byte pitch, byte velocity)
 {
@@ -55,14 +54,15 @@ void doSomeStuffWithNoteOn(byte channel, byte pitch, byte velocity)
 
 void setup()
 {
+...
     MIDI.begin();
-
+...
     AppleMIDI.setHandleNoteOn(doSomeStuffWithNoteOn);
 }
 
 void loop()
 {
-    MIDI.run();
+    MIDI.read();
 }
 ```
 
