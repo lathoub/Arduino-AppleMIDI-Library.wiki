@@ -76,6 +76,6 @@ AppleMIDI.disconnectCallbackFromType(midi::NoteOn);
 
 ### My sketch is very slow, what's going on ?
 
-First, you need to call `AppleMIDI.run()` frequently, to have the lowest latency possible. Raw MIDI data is stored in the Serial buffer, but the library can only extract it when you call `AppleMIDI.run()`.
+First, you need to call `MIDI.read()` frequently, to have the lowest latency possible. Raw MIDI data is stored in buffers, but the library can only extract it when you call `MIDI.read()`.
 
-Make sure that your callbacks are not blocking: they should be short and not induce delay (ie: they return as soon as possible), as they are launched from within AppleMIDI.run (thus in the loop).
+Make sure that your callbacks are not blocking: they should be short and not induce delay (ie: they return as soon as possible), as they are launched from within MIDI.read() (thus in the loop).
