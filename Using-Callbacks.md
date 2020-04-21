@@ -55,13 +55,14 @@ void doSomeStuffWithNoteOn(byte channel, byte pitch, byte velocity)
 
 void setup()
 {
-    AppleMIDI.begin();
+    MIDI.begin();
+
     AppleMIDI.setHandleNoteOn(doSomeStuffWithNoteOn);
 }
 
 void loop()
 {
-    AppleMIDI.run();
+    MIDI.run();
 }
 ```
 
