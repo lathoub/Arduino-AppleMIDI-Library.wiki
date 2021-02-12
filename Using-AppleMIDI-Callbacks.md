@@ -29,6 +29,7 @@ Example:
 
 Define `USE_EXT_CALLBACKS` before including `#include <AppleMIDI.h>` (Extended callbacks need to be explicitly defined, to avoid using too much memory)
 
+The following callback are available (the name explains what they do):
 * setHandleException
 * setHandleReceivedRtp
 * setHandleStartReceivedMidi
