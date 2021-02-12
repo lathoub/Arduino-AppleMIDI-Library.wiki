@@ -1,6 +1,8 @@
 ## AppleMIDI callbacks
 
-### Default callbacks
+AppleMIDI callback work in the same way as [MIDI Callbacks](https://github.com/FortySevenEffects/arduino_midi_library/wiki/Using-Callbacks).
+
+### Default AppleMIDI callbacks
 
 Similar to MIDI callbacks, AppleMIDI has its own specific callbacks.
 * setHandleConnected
@@ -23,7 +25,7 @@ Example:
   });
 ```
 
-### Extended Callbacks
+### Extended AppleMIDI Callbacks
 
 Define `USE_EXT_CALLBACKS` before including `#include <AppleMIDI.h>` (Extended callbacks need to be explicitly defined, to avoid using too much memory)
 
