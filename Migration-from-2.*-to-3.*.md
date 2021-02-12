@@ -53,3 +53,5 @@ void OnAppleMidiException(const APPLEMIDI_NAMESPACE::ssrc_t& ssrc, const APPLEMI
   }
 }
 ```
+
+More on [AppleMIDI Callbacks](https://github.com/lathoub/Arduino-AppleMIDI-Library/wiki/Using-AppleMIDI-Callbacks)
