@@ -13,7 +13,7 @@
 
 ### The MACRO Definition
 
-To make it easier to read, the MACRO has been multi-lined
+To make it easier to read, the MACRO has been multi-lined and \ removed
 
 ```
 #define APPLEMIDI_CREATE_INSTANCE(Type, Name, SessionName, Port)
