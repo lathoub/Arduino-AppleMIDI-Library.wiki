@@ -2,6 +2,8 @@ Read the important migration page first, when you are migrating from [v1.* to v2
 
 ## Minimum Setup
 
+All examples in the [examples](https://github.com/lathoub/Arduino-AppleMIDI-Library/tree/master/examples) folder
+
 ### W5500 based Ethernet
 
 ```cpp
@@ -72,3 +74,5 @@ Add callbacks for AppleMIDI connection and disconnection
     DBG(F("Disconnected"), ssrc);
   });
 ```
+
+More usages in the [examples](https://github.com/lathoub/Arduino-AppleMIDI-Library/tree/master/examples) folder
