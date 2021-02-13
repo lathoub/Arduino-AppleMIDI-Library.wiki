@@ -1,3 +1,13 @@
+`APPLEMIDI_CREATE_INSTANCE(EthernetUDP, MIDI, "AppleMIDI-Arduino", DEFAULT_CONTROL_PORT);`
+
+                               |         |             |             |
+                               |         |             |             +-> Default UDP port is 5004
+                               |         |             +---------------> AppleMIDI session name
+                               |         +-----------------------------> Variable name used in the sketch
+                               |                                         also create an instance AppleMIDI
+                               +---------------------------------------> UDP class from the Ethernet lib.
+
+
 ```
 #define APPLEMIDI_CREATE_INSTANCE(Type, Name, SessionName, Port)
 1)    APPLEMIDI_NAMESPACE::AppleMIDISession<Type> Apple##Name(SessionName, Port);
