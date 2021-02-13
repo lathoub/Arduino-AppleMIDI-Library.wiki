@@ -2,7 +2,7 @@
 
 The mechanism to create the MIDI and AppleMIDI instance uses c++ templates. 
 
-This library, and the underlying MIDI library, does not allocate or deallocate memory at runtime risking memory fragmentation and reboots.
+This library, and the underlying MIDI library, do **not** allocate (and free) memory at runtime risking memory fragmentation and reboots.
 
 
 `APPLEMIDI_CREATE_INSTANCE(EthernetUDP, MIDI, "AppleMIDI-Arduino", DEFAULT_CONTROL_PORT);`
