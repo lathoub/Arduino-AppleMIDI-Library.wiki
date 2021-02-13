@@ -23,3 +23,10 @@ resolves to
                                +---------------------------------------> UDP class from the Ethernet lib.
 
 
+### Minimum Setup on a Teensy 4.1
+
+```cpp
+#include <NativeEthernet.h>
+#include <AppleMIDI.h>
+APPLEMIDI_CREATE_DEFAULTSESSION_INSTANCE();
+```
