@@ -17,11 +17,11 @@ To make it easier to read, the MACRO has been multi-lined and \ removed
 
 ```
 #define APPLEMIDI_CREATE_INSTANCE(Type, Name, SessionName, Port)
-1)    APPLEMIDI_NAMESPACE::AppleMIDISession<Type> Apple##Name(SessionName, Port);
-2)    MIDI_NAMESPACE::MidiInterface< 
-3)          APPLEMIDI_NAMESPACE::AppleMIDISession<Type>, 
-4)          APPLEMIDI_NAMESPACE::AppleMIDISettings>
-5)       Name((APPLEMIDI_NAMESPACE::AppleMIDISession<Type>&)Apple##Name);
+1.    APPLEMIDI_NAMESPACE::AppleMIDISession<Type> Apple##Name(SessionName, Port);
+2.    MIDI_NAMESPACE::MidiInterface< 
+3.          APPLEMIDI_NAMESPACE::AppleMIDISession<Type>, 
+4.          APPLEMIDI_NAMESPACE::AppleMIDISettings>
+5.       Name((APPLEMIDI_NAMESPACE::AppleMIDISession<Type>&)Apple##Name);
 ```
 
 1) Create an AppleMIDI instance, with a given sessionName and default port.
