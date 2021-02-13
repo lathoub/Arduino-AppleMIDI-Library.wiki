@@ -24,7 +24,7 @@ To make it easier to read, the MACRO has been multi-lined and \ removed
 5.       Name((APPLEMIDI_NAMESPACE::AppleMIDISession<Type>&)Apple##Name);
 ```
 
-1) Create an AppleMIDI instance, with a given sessionName and default port.
+1) Create an AppleMIDI instance, with a given sessionName and (default) port.
 2) The FortySevenEffects MidiInterface template
 3) Provide the UDP class as Type
 4) Specific AppleMIDI Settings
