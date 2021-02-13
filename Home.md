@@ -1,4 +1,4 @@
-Read the important migration page first, when you are migrating from v1.* to v2.* or from v2.* to v3.*
+Read the important migration page first, when you are migrating from [v1.* to v2.*](https://github.com/lathoub/Arduino-AppleMIDI-Library/wiki/Migration-from-v1.*-to-v2.*) or from v2.* to v3.*
 
 ### Minimum Setup
 
