@@ -2,6 +2,8 @@ Read the important migration page first, when you are migrating from [v1.* to v2
 
 ## On RTP-MIDI
 
+From the creators: https://john-lazzaro.github.io/rtpmidi/
+
 [Wiki](https://en.wikipedia.org/wiki/RTP-MIDI) and [Introduction](https://www.jlightmedia.com/rtp-midi) to RTP-MIDI aka AppleMIDI
 
 ## Minimum Setup
