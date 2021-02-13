@@ -1,6 +1,7 @@
 Read the important migration page first, when you are migrating from [v1.* to v2.*](https://github.com/lathoub/Arduino-AppleMIDI-Library/wiki/Migration-from-v1.*-to-v2.*) or from [v2.* to v3.*](https://github.com/lathoub/Arduino-AppleMIDI-Library/wiki/Migration-from-2.*-to-3.*)
 
 ## Minimum Setup
+
 ### W5500 based Ethernet
 
 ```cpp
@@ -32,6 +33,7 @@ resolves to
                                |         |             |             +-> Default UDP port is 5004
                                |         |             +---------------> AppleMIDI session name
                                |         +-----------------------------> Variable name used in the sketch
+                                                                         also create an instance AppleMIDI
                                +---------------------------------------> UDP class from the Ethernet lib.
 
 
@@ -56,21 +58,17 @@ void setup()
 
 ```
 
-### Minimum Setup on an ESP8266
+## Knowing when device is connected to a session
+
+Add callbacks for AppleMIDI connection and disconnection
 
 ```cpp
-#include <ESP8266WiFi.h>
-#include <WiFiClient.h>
-#include <WiFiUdp.h>
-
-#include <AppleMIDI.h>
-APPLEMIDI_CREATE_DEFAULTSESSION_INSTANCE();
-```
-
-### Minimum Setup on a Teensy 4.1
-
-```cpp
-#include <NativeEthernet.h>
-#include <AppleMIDI.h>
-APPLEMIDI_CREATE_DEFAULTSESSION_INSTANCE();
+  AppleMIDI.setHandleConnected([](const APPLEMIDI_NAMESPACE::ssrc_t & ssrc, const char* name) {
+    isConnected++;
+    DBG(F("Connected to session"), ssrc, name);
+  });
+  AppleMIDI.setHandleDisconnected([](const APPLEMIDI_NAMESPACE::ssrc_t & ssrc) {
+    isConnected--;
+    DBG(F("Disconnected"), ssrc);
+  });
 ```
