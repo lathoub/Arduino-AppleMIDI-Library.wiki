@@ -22,10 +22,7 @@ byte mac[] = { 0xDE, 0xAD, 0xBE, 0xEF, 0xFE, 0xED };
 
 void setup()
 {
-  if (Ethernet.begin(mac) == 0) {
-    Serial.println(F("Failed DHCP, check network cable & reboot"));
-    for (;;);
-  }
+  Ethernet.begin(mac);
 
   MIDI.begin(); // just like the serial MIDI interface
 
