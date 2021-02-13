@@ -30,4 +30,4 @@ A slower ATMEGA2560 has a fixed latency around 3 ms.
 
 ![atmega2560](https://github.com/lathoub/Arduino-AppleMIDI-Library/blob/master/res/latency/atmega2560.png)
 
-(All above measurements done using the Ethernet3 library)
+(All above measurements done using the Ethernet3 library with an W5500 chip)
