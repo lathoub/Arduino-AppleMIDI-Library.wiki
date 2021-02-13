@@ -60,7 +60,7 @@ void setup()
 
 ```
 
-## Knowing when device is connected to a session
+## Knowing when your device is connected to a session
 
 Add callbacks for AppleMIDI connection and disconnection
 
