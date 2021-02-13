@@ -55,8 +55,8 @@ https://github.com/arduino-libraries/Ethernet/blob/75a3c37b5e513305b82e926ca6a4f
 It is important to also uncomment `ETHERNET_LARGE_BUFFERS`
 By setting MAX_SOCK_NUM to 4 and ETHERNET_LARGE_BUFFERS, a larger buffer is available at the cost of sockets.
 
-### Use the Ethernet3 Library
-The [Ethernet3 Library](https://github.com/sstaub/Ethernet3) has fixed this issue and lets you set the MAX_SOCK_NUM.
+### Use the Ethernet3 Library (W5500 only)
+The [Ethernet3 Library](https://github.com/sstaub/Ethernet3) has fixed this issue and lets you set the maxSockets.
 ```
 Ethernet.init(4); // maxSockNum = 4 Socket 0...3 -> RX/TX Buffer 4k
 ```
@@ -70,6 +70,6 @@ The above modification is also recommended for MacOS users.
 
 ## Conclusion
 
-Close the Ethernet Library or use the newer Ethernet3 library.
+Clone the Ethernet Library or use the newer Ethernet3 library.
 
 See [here](https://github.com/lathoub/Arduino-AppleMIDI-Library/issues/100) how this issue was discovered and fixed (thanks to @bjoernbau)
