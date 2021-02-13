@@ -1,3 +1,6 @@
+To have latency visible in the MacOS MIDI Network Setup, make sure the `TimestampRtpPackets` is set to `true` in the `AppleMIDI_Settings.h`
+https://github.com/lathoub/Arduino-AppleMIDI-Library/blob/bba15666b0e340c7a48adfbc61a4e898a28c23fd/src/AppleMIDI_Settings.h#L33-L35
+
 ## Wi-Fi
 This library will run on WIFI hardware (WIFI Shield or ESP32 Wifi), but when low latency is needed, go for wired Ethernet. 
 
