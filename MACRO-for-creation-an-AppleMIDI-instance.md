@@ -11,6 +11,10 @@
                                 +---------------------------------------> UDP class from the Ethernet lib.
 
 
+### The MACRO Definition
+
+To make it easier to read, the MACRO has been multi-lined
+
 ```
 #define APPLEMIDI_CREATE_INSTANCE(Type, Name, SessionName, Port)
 1)    APPLEMIDI_NAMESPACE::AppleMIDISession<Type> Apple##Name(SessionName, Port);
