@@ -1,7 +1,24 @@
-Read the important migration page first, when you are migrating from v1.* to v2.*
+Read the important migration page first, when you are migrating from v1.* to v2.* or from v2.* to v3.*
 
-### Using MIDI.begin
-In the `setup()` function of the Arduino, you **must** call the `MIDI.begin();` method. This will create a default session name "Arduino" and ready to be connected to. If you do not call the .begin() method, no session will be created and you will not able to access the session.
+### Minimum Setup
 
-### Using MIDI.read
-Call `MIDI.read();` as much as possible in `loop()` to minimise the latency. The run method will read incoming bytes and parse them against he MIDI protocol.
+```cpp
+#include <AppleMIDI.h>
+APPLEMIDI_CREATE_DEFAULTSESSION_INSTANCE();
+```
+
+That is it, the rest is like you would make a MIDI application using the [FortySevenEffects MIDI library](https://github.com/FortySevenEffects/arduino_midi_library).
+
+`APPLEMIDI_CREATE_DEFAULTSESSION_INSTANCE();`
+
+resolves to
+
+`APPLEMIDI_CREATE_INSTANCE(EthernetUDP, MIDI, "AppleMIDI-Arduino", DEFAULT_CONTROL_PORT);`
+
+                               |         |             |                     |
+                               |         |             |                     +-> Default port is 5004
+                               |         |             +-----------------------> AppleMIDI session name
+                               |         +-------------------------------------> Variable name used in the sketch
+                               +-----------------------------------------------> UDP class from the Ethernet library
+
+
