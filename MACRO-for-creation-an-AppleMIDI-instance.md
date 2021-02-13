@@ -1,8 +1,8 @@
 ```cpp
 #define APPLEMIDI_CREATE_INSTANCE(Type, Name, SessionName, Port)
-    APPLEMIDI_NAMESPACE::AppleMIDISession<Type> Apple##Name(SessionName, Port);
-    MIDI_NAMESPACE::MidiInterface< 
-          APPLEMIDI_NAMESPACE::AppleMIDISession<Type>, 
-          APPLEMIDI_NAMESPACE::AppleMIDISettings>
-       Name((APPLEMIDI_NAMESPACE::AppleMIDISession<Type>&)Apple##Name);
+1)    APPLEMIDI_NAMESPACE::AppleMIDISession<Type> Apple##Name(SessionName, Port);
+2)    MIDI_NAMESPACE::MidiInterface< 
+3)          APPLEMIDI_NAMESPACE::AppleMIDISession<Type>, 
+4)          APPLEMIDI_NAMESPACE::AppleMIDISettings>
+5)       Name((APPLEMIDI_NAMESPACE::AppleMIDISession<Type>&)Apple##Name);
 ```
