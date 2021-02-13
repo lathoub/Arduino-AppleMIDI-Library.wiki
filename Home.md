@@ -1,11 +1,23 @@
 Read the important migration page first, when you are migrating from [v1.* to v2.*](https://github.com/lathoub/Arduino-AppleMIDI-Library/wiki/Migration-from-v1.*-to-v2.*) or from [v2.* to v3.*](https://github.com/lathoub/Arduino-AppleMIDI-Library/wiki/Migration-from-2.*-to-3.*)
 
-### Minimum Setup
+## Minimum Setup
+### W5500 based Ethernet
 
 ```cpp
 #include <Ethernet.h>
 #include <AppleMIDI.h>
 APPLEMIDI_CREATE_DEFAULTSESSION_INSTANCE();
+...
+byte mac[] = { 0xDE, 0xAD, 0xBE, 0xEF, 0xFE, 0xED };
+...
+
+void setup()
+{
+  if (Ethernet.begin(mac) == 0) {
+    Serial.println(F("Failed DHCP, check network cable & reboot"));
+    for (;;);
+  }
+
 ```
 
 That is it, the rest is like you would make a MIDI application using the [FortySevenEffects MIDI library](https://github.com/FortySevenEffects/arduino_midi_library).
