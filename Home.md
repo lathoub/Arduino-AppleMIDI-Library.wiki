@@ -23,6 +23,38 @@ resolves to
                                +---------------------------------------> UDP class from the Ethernet lib.
 
 
+### Minimum Setup on an ESP32
+
+```cpp
+#include <WiFi.h>
+#include <WiFiClient.h>
+#include <WiFiUdp.h>
+
+#include <AppleMIDI.h>
+APPLEMIDI_CREATE_DEFAULTSESSION_INSTANCE();
+...
+void setup()
+{
+  WiFi.begin("yourSSID", "secretpasswd");
+
+  while (WiFi.status() != WL_CONNECTED) {
+    delay(500);
+    DBG("Establishing connection to WiFi..");
+  }
+
+```
+
+### Minimum Setup on an ESP8266
+
+```cpp
+#include <ESP8266WiFi.h>
+#include <WiFiClient.h>
+#include <WiFiUdp.h>
+
+#include <AppleMIDI.h>
+APPLEMIDI_CREATE_DEFAULTSESSION_INSTANCE();
+```
+
 ### Minimum Setup on a Teensy 4.1
 
 ```cpp
