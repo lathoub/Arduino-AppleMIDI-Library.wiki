@@ -3,6 +3,7 @@ Read the important migration page first, when you are migrating from [v1.* to v2
 ### Minimum Setup
 
 ```cpp
+#include <Ethernet.h>
 #include <AppleMIDI.h>
 APPLEMIDI_CREATE_DEFAULTSESSION_INSTANCE();
 ```
