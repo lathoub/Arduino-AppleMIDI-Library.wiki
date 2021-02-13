@@ -6,3 +6,6 @@
 4)          APPLEMIDI_NAMESPACE::AppleMIDISettings>
 5)       Name((APPLEMIDI_NAMESPACE::AppleMIDISession<Type>&)Apple##Name);
 ```
+
+1) Create an AppleMIDI instance, with a given sessionName and default port.
+2) The FortySevenEffects `MidiInterface` template
