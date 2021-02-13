@@ -10,7 +10,7 @@ From the creators: https://john-lazzaro.github.io/rtpmidi/
 
 All examples in the [examples](https://github.com/lathoub/Arduino-AppleMIDI-Library/tree/master/examples) folder
 
-### W5500 based Ethernet
+### W5*00 based Ethernet
 
 ```cpp
 #include <Ethernet.h>
