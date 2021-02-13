@@ -27,6 +27,8 @@ void setup()
     for (;;);
   }
 
+  MIDI.begin(); // just like the serial MIDI interface
+
 ```
 
 That is it, the rest is like you would make a MIDI application using the [FortySevenEffects MIDI library](https://github.com/FortySevenEffects/arduino_midi_library).
