@@ -61,6 +61,13 @@ The [Ethernet3 Library](https://github.com/sstaub/Ethernet3) has fixed this issu
 Ethernet.init(4); // maxSockNum = 4 Socket 0...3 -> RX/TX Buffer 4k
 ```
 
+### Logging errors (Windows only)
+rtpMIDi allows logging of Errors to a file; each error (MIDI parse error, SequenceNr missing,...). 
+
+![LogErrors](https://github.com/lathoub/Arduino-AppleMIDI-Library/blob/master/res/LogErrors.PNG)
+
+When the logfile is created, it indicates an error occured caused by buffer overruns or SPI transfer issues. Modidy Ethernet.h as described here or use Ethernet3 (W5500). If the error persist, consider creating an issue.
+
 ## Apple
 On MacOS, multiple MIDI command are combined in 1 rtpMIDI message, as per the [RFC6295 spec](https://github.com/lathoub/Arduino-AppleMIDI-Library/blob/master/doc/RFC6295_notes.md#midi-command-section). The chance for buffer overruns is less likely, but can still happen.
 
