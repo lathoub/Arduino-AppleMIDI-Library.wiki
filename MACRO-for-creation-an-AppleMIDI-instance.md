@@ -1,4 +1,4 @@
-```cpp
+```
 #define APPLEMIDI_CREATE_INSTANCE(Type, Name, SessionName, Port)
 1)    APPLEMIDI_NAMESPACE::AppleMIDISession<Type> Apple##Name(SessionName, Port);
 2)    MIDI_NAMESPACE::MidiInterface< 
