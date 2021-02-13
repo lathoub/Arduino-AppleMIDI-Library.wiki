@@ -30,6 +30,7 @@ That is it, the rest is like you would make a MIDI application using the [FortyS
 resolves to
 
 `APPLEMIDI_CREATE_INSTANCE(EthernetUDP, MIDI, "AppleMIDI-Arduino", DEFAULT_CONTROL_PORT);`
+
                                |         |             |             |
                                |         |             |             +-> Default UDP port is 5004
                                |         |             +---------------> AppleMIDI session name
