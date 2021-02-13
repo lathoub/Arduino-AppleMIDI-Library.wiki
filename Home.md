@@ -1,7 +1,8 @@
 Read the important migration page first, when you are migrating from [v1.* to v2.*](https://github.com/lathoub/Arduino-AppleMIDI-Library/wiki/Migration-from-v1.*-to-v2.*) or from [v2.* to v3.*](https://github.com/lathoub/Arduino-AppleMIDI-Library/wiki/Migration-from-2.*-to-3.*)
 
 ## On RTP-MIDI
-[Introduction](https://www.jlightmedia.com/rtp-midi) to RTP-MIDI aka AppleMIDI 
+
+[Wiki](https://en.wikipedia.org/wiki/RTP-MIDI) and [Introduction](https://www.jlightmedia.com/rtp-midi) to RTP-MIDI aka AppleMIDI
 
 ## Minimum Setup
 
