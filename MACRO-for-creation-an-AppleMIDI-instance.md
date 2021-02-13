@@ -9,3 +9,6 @@
 
 1) Create an AppleMIDI instance, with a given sessionName and default port.
 2) The FortySevenEffects `MidiInterface` template
+3)      Provide the UDP class as `Type`
+4)      Specific AppleMIDI Settings
+5) The MIDI instance
