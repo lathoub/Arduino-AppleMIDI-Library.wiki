@@ -74,5 +74,3 @@ Add callbacks for AppleMIDI connection and disconnection
     DBG(F("Disconnected"), ssrc);
   });
 ```
-
-More usages in the [examples](https://github.com/lathoub/Arduino-AppleMIDI-Library/tree/master/examples) folder
