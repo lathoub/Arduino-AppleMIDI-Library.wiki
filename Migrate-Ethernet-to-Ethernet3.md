@@ -1,3 +1,5 @@
+# Only for Wiznet W5500 chip
+
 ### Home of Ethernet3
 https://github.com/sstaub/Ethernet3
 
