@@ -68,6 +68,10 @@ rtpMIDi allows logging of Errors to a file; each error (MIDI parse error, Sequen
 
 When the logfile is created, it indicates an error occured caused by buffer overruns or SPI transfer issues. Modidy Ethernet.h as described here or use Ethernet3 (W5500). If the error persist, consider creating an issue.
 
+```
+[   172768.600] rtpMIDI_1_1_14_247 [ DIAG_ERROR   ]: Controller: We don't understand this command: 6172
+```
+
 ## Apple
 On MacOS, multiple MIDI command are combined in 1 rtpMIDI message, as per the [RFC6295 spec](https://github.com/lathoub/Arduino-AppleMIDI-Library/blob/master/doc/RFC6295_notes.md#midi-command-section). The chance for buffer overruns is less likely, but can still happen.
 
