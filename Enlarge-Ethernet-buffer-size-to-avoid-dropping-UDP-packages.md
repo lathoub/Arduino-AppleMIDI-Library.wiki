@@ -62,7 +62,7 @@ Ethernet.init(4); // maxSockNum = 4 Socket 0...3 -> RX/TX Buffer 4k
 ```
 
 ### Logging errors (Windows only)
-rtpMIDi allows logging of Errors to a file; each error (MIDI parse error, SequenceNr missing,...). 
+rtpMIDi allows logging of Errors to a file. 
 
 ![LogErrors](https://github.com/lathoub/Arduino-AppleMIDI-Library/blob/master/res/LogErrors.PNG)
 
