@@ -53,7 +53,7 @@ https://github.com/arduino-libraries/Ethernet/blob/75a3c37b5e513305b82e926ca6a4f
 #define ETHERNET_LARGE_BUFFERS
 ```
 It is important to also uncomment `ETHERNET_LARGE_BUFFERS`
-By setting MAX_SOCK_NUM to 4 and ETHERNET_LARGE_BUFFERS, a larger buffer is available at the cost of sockets.
+By setting MAX_SOCK_NUM to 4 and ETHERNET_LARGE_BUFFERS, a larger buffer is available at the cost of the number of available sockets.
 
 ### Use the Ethernet3 Library (W5500 only)
 The [Ethernet3 Library](https://github.com/sstaub/Ethernet3) has fixed this issue and lets you set the maxSockets.
