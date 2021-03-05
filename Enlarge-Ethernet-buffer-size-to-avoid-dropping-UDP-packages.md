@@ -1,5 +1,5 @@
 ## Windows
-When using AppleMIDI on Windows, the 'Out of the Box' [Ethernet Library](https://github.com/arduino-libraries/Ethernet) could potentially drop packages (and therefor MIDI messages), because [the rtpMIDI application](https://www.tobias-erichsen.de/software/rtpmidi.html) does not MIDI message in a single package when send at the same time - rather it sends them 1 by 1 (Unlike on MacOS, where they are packed together). When playing a MIDI-file, the player will often reset effects on all channel before playing the MIDI messages from the file. This reset operation can send more than 100 messages at the same time:
+When using AppleMIDI on Windows, the 'Out of the Box' [Ethernet Library](https://github.com/arduino-libraries/Ethernet) could potentially drop packages (and therefor MIDI messages), because [the rtpMIDI application](https://www.tobias-erichsen.de/software/rtpmidi.html) does not put multiple MIDI message in a single package when send at the same time - rather it sends them 1 by 1 (Unlike on MacOS, where they are packed together). When playing a MIDI-file, the player will often reset effects on all channel before playing the MIDI messages from the file. This reset operation can send more than 100 messages at the same time:
 
 ```
 ControlChange 1 123 0
