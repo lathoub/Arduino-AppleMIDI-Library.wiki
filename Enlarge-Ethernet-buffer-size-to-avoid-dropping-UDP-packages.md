@@ -66,7 +66,7 @@ rtpMIDi allows logging of Errors to a file.
 
 ![LogErrors](https://github.com/lathoub/Arduino-AppleMIDI-Library/blob/master/res/LogErrors.PNG)
 
-When the logfile is created, it indicates an error occured caused by buffer overruns or SPI transfer issues. Modidy Ethernet.h as described here or use Ethernet3 (W5500). If the error persist, consider creating an issue.
+When the logfile is created, it indicates an error occured caused by buffer overruns or SPI transfer issues. Modify Ethernet.h as described here or use Ethernet3 (W5500). If the error persist, consider creating an issue.
 
 ```
 [   172768.600] rtpMIDI_1_1_14_247 [ DIAG_ERROR   ]: Controller: We don't understand this command: 6172
