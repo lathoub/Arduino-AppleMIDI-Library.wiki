@@ -28,7 +28,7 @@ https://github.com/arduino-libraries/Ethernet/blob/75a3c37b5e513305b82e926ca6a4f
 2 options to resolve the issue:
 ### Modify Ethernet Library
 * Clone the [Ethernet Library](https://github.com/arduino-libraries/Ethernet)
-* Change the code
+* Change the code in `Ethernet.h`
 
 ```
 /*
